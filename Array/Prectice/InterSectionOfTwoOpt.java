@@ -29,7 +29,7 @@ public class InterSectionOfTwoOpt {
 
       }
     public static void main(String args[]){
-        int arr1[]={1,2,3,4,5};
+        int arr1[]={1,2,3,5};
         int arr2[]={2,3,4,6};
               System.out.print(interSec(arr1, arr2));
     }
