@@ -3,12 +3,12 @@ package Array.Prectice;
 import java.util.Arrays;
 
 /**
- * SortArrayBetter
+ * SortedArrayBrute
  */
-public class SortArrayBetter {
+public class SortedArrayBrute {
 
     public static void main(String args[]){
-        int arr[]={2,2,1,0,1,0};
+        int arr[]={2,1,0,1,2,0};
         
         //Array built in function
         Arrays.sort(arr);
