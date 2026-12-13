@@ -8,9 +8,9 @@ public class SortedArrayOptimal {
     public static void main(String args[]){
 
             int arr[]={2,2,1,1,0,0};
-        int low=0;
-        int mid=0;
-        int high=arr.length-1;
+            int low=0;
+            int mid=0;
+            int high=arr.length-1;
 
         while (mid<=high) {
             if(arr[mid]==0){
