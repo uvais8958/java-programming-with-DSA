@@ -8,7 +8,8 @@ import java.util.*;
  */
 public class FourSumBrute {
 
-    public static void main(String args[]){
+
+     public static void main(String args[]){
         int arr[]={1,0,-1,0,-2,2};
         int target=0;
         int n=arr.length;
