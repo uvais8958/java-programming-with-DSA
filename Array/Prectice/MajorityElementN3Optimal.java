@@ -58,10 +58,7 @@ public class MajorityElementN3Optimal {
             ans.add(condidate2);
         }
         return ans;
-
-
 } 
-    
     
     public static void main(String args[]){
            int nums[]={1,2,2,2,3,1,1};
